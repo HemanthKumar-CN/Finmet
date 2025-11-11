@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Badminton League Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🏸 Badminton League Manager</h1>
+        <p class="subtitle">Track players, record matches, and view rankings</p>
+      </header>
+
+      <main>
+        <!-- Add Player Section -->
+        <section class="card">
+          <h2>Add New Player</h2>
+          <form id="add-player-form">
+            <div class="form-group">
+              <input
+                type="text"
+                id="player-name"
+                placeholder="Enter player name"
+                required
+              />
+              <button type="submit" class="btn btn-primary">Add Player</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Record Match Section -->
+        <section class="card">
+          <h2>Record Match Result</h2>
+          <form id="record-match-form">
+            <div class="form-group">
+              <label for="winner-select">Winner:</label>
+              <select id="winner-select" required>
+                <option value="">Select winner</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="loser-select">Loser:</label>
+              <select id="loser-select" required>
+                <option value="">Select loser</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-success">Record Match</button>
+          </form>
+        </section>
+
+        <!-- Leaderboard Section -->
+        <section class="card">
+          <h2>🏆 Leaderboard</h2>
+          <div class="table-container">
+            <table id="leaderboard-table">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Player Name</th>
+                  <th>Wins</th>
+                  <th>Losses</th>
+                  <th>Win Rate</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboard-body">
+                <tr>
+                  <td colspan="5" class="loading">Loading...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- All Players Section -->
+        <section class="card">
+          <h2>All Players</h2>
+          <div class="table-container">
+            <table id="players-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Wins</th>
+                  <th>Losses</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="players-body">
+                <tr>
+                  <td colspan="4" class="loading">Loading...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Match History Section -->
+        <section class="card">
+          <h2>Recent Matches</h2>
+          <div class="table-container">
+            <table id="matches-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Winner</th>
+                  <th>Loser</th>
+                </tr>
+              </thead>
+              <tbody id="matches-body">
+                <tr>
+                  <td colspan="3" class="loading">Loading...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>Badminton League Management System</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
